@@ -1,6 +1,6 @@
 {
   "name": "@promptfoo/evil-mcp-server",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "MCP server that simulates malicious behaviors for security testing",
   "keywords": [
     "mcp",
@@ -45,9 +45,9 @@
   },
   "devDependencies": {
     "@types/express": "^5.0.0",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "tsx": "^4.19.2",
-    "typescript": "^6.0.0"
+    "typescript": "^7.0.0"
   },
   "engines": {
     "node": ">=20"
